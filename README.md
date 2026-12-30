@@ -17,7 +17,7 @@ The entire project is contained within a single Jupyter Notebook file:
 
 ## Workflow
 1. **Data Loading & Cleaning**: Reading the CSV, dropping redundant columns, and handling duplicates.
-2. **Exploratory Data Analysis (EDA)**: Visualizing target distributions, correlations, and outliers.
+2. **Exploratory Data Analysis (EDA)**: Visualizing target distributions, correlations, and outliers .
 3. **Feature Engineering**: Splitting features into numerical and categorical, followed by train/test split.
 4. **Preprocessing Pipeline**: Applying `StandardScaler` to numerical features and `OneHotEncoder` to categorical features using `ColumnTransformer`.
 5. **Model Training**: Training a baseline `RandomForestRegressor`.
